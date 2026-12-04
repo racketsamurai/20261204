@@ -5,7 +5,7 @@ function setup() {
 }
 
 function draw() {
-  drawBackground();
+  drawBackground(200,200,255);
   updatePlayer();
   drawPlayer();
   updateEnemy();
